@@ -1,0 +1,332 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% if title %}
+        <title>PortFolio-{{ title }}</title>
+    {% else %}
+        <title>PortFolio-Websites</title>
+    {% endif %}
+    <link rel="stylesheet" href="{% static 'style.css'%}">
+    <link rel="stylesheet" href="{% static 'fontawesome/css/all.min.css' %}">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <div class="logo-circle">P</div>
+            <h2>Philemon</h2>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <ul>
+                <li><a href="#section1">Home</a></li>
+                <li><a href="#section2">About</a></li>
+                <li><a href="#section3">Projects</a></li>
+                <li><a href="#section5">Services</a></li>
+                <li><a href="#section4">Blogs</a></li>
+                <li><a href="#section6">Contacts</a></li>
+            </ul>
+        </div>
+        <div class="hamburger-container">
+            <i class="fas fa-bars" id="hamburger"></i>
+        </div>
+    </nav>
+    {% for message in messages %}
+      <div class="message move-up">
+        <p>{{ message }}</p>
+      </div>
+      {% endfor %}
+    <section class="section1" id="section1">
+        <main>
+            <div class="main-1">
+                <div class="main-1-heading">
+                    <h2 >Hello,<br> <span id="typing"></span></h2>
+                </div>
+                <div class="main-1-text move-up">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                        Aut error explicabo perferendis, in porro sunt voluptates 
+                        nesciunt facere eveniet, eaque veniam aliquid cumque repudiandae
+                        placeat, dolor odit voluptas reprehenderit sequi quisquam dignissimos. 
+                        Ad alias doloremque fugit officiis, totam architecto tempore.
+                    </p>
+                </div>
+                <div class="main-1-button">
+                    <button class="hello-btn"><a href="#section6">Say Hello! <i class="fa fa-handshake"></i></a></button>
+                    <button><a href="mailto:oyinbook@gmail.com">Email Me <i class="fa fa-envelope"></i></a></button>
+                </div>
+            </div>
+            <div class="main-2">
+                <div class="same move-up">
+                    <div class="heads">
+                        <h2>3 Yrs.</h2>
+                    </div>
+                    <div class="text">
+                        <p>Experience</p>
+                    </div>
+                </div>
+                <div class="same move-up">
+                    <div class="heads">
+                        <h2>10+</h2>
+                    </div>
+                    <div class="text">
+                        <p>Projects</p>
+                    </div>
+                </div>
+                <div class="same move-up">
+                    <div class="heads">
+                        <h2>05</h2>
+                    </div>
+                    <div class="text">
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </main>
+        <aside class="move-up">
+            <img src="{% static 'images/istockphoto-2148108840-612x612.jpg' %}">
+        </aside>
+    </section>
+    <section class="section2" id="section2">
+        <div class="sec2">
+            <aside>
+                <img src="{% static 'images/istockphoto-2148108840-612x612.jpg'%}" class="move-up">
+                <div class="social-links move-up">
+                    <a href="https://www.youtube.com/@OyinladeOyinloye"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/dah_real_lade/profilecard/?igsh=NzkxMTloeGMxZHQy"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/oyinlade-oyinloye-3159ba292"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/oyincodes06"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/1realade?t=XsHPCbw8OIRce9wcxWXdew&s=09"><i class="fab fa-twitter"></i></a>
+                </div>
+            </aside>
+            <main>
+                <div class="inner">
+                    <h2>
+                        I'm a Professional Website  <br>Developer
+                    </h2>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis, maiores! Ipsam assumenda, dolorum iure consectetur corrupti nemo provident cupiditate dolorem veritatis. Itaque beatae vitae voluptas corrupti hic quae libero ad.
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis, maiores! Ipsam assumenda, dolorum iure consectetur corrupti nemo provident cupiditate dolorem veritatis. Itaque beatae vitae voluptas corrupti hic quae libero ad.
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis, maiores! Ipsam assumenda, dolorum iure consectetur corrupti nemo provident cupiditate dolorem veritatis. Itaque beatae vitae voluptas corrupti hic quae libero ad.
+                    </p>
+                    <div class="inner-button move-up">
+                    <button class="project">My Projects</button>
+                    <button><a href=""><i class="fa fa-download"></i>  Download CV</a></button>
+                </div>
+
+                </div>
+            </main>
+        </div>
+    </section>
+    <section class="section3" id="section3">
+        <div class="heading">
+            <h2>
+                Projects
+            </h2>
+            <p>Here's is a selection of my recent work, showcasing my 
+                skills in <br>creating user-centric and visually appealing interfaces</p>
+        </div>
+        <div class="content">
+            <div class="content-container" id="container1">
+                <div class="box-project move-up">
+                    <img src="{% static 'images/slides (1).jpg' %}" alt="">
+                    <div class="values">
+                        <p class="values-p1">WEB DEVELOPMENT</p>
+                        <h2>School Website (Dashboard)</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="box-project move-up">
+                    <img src="{% static 'images/slides (2).jpg' %}" class="move-up">
+                    <div class="values">
+                        <p class="values-p1">WEB DEVELOPMENT</p>
+                        <h2>Real-Estate Website</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="box-project move-up">
+                    <img src="{% static 'images/slides (3).jpg' %}" alt="">
+                    <div class="values">
+                        <p class="values-p1">WEB DEVELOPMENT</p>
+                        <h2>E-Commerce Website</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="content-container" id="container2">
+                 <div class="box-project move-up">
+                    <img src="{% static 'images/slides (4).jpg' %}" alt="">
+                    <div class="values">
+                        <p class="values-p1">PYTHON PROGRAMMING</p>
+                        <h2>Banking System Programs</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                 </div>
+                <div class="box-project move-up">
+                    <img src="{% static 'images/slides (5).jpg' %}" alt="">
+                    <div class="values">
+                        <p class="values-p1">PYTHON PROGRAMMING</p>
+                        <h2>Electricity System Programs</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="box-project move-up">
+                    <img src="{% static 'images/istockphoto-2148108840-612x612.jpg' %}" alt="">
+                    <div class="values">
+                        <p class="values-p1">WEB DEVELOPMENT</p>
+                        <h2>Transport Service Websites</h2>
+                        <p class="values-p2">Lorem ipsum dolor sit amet 
+                            consectetur adipisicing elit. 
+                            Veniam voluptate cumque provident magni 
+                            quisquam esse?
+                        </p>
+                        <button>Learn More <i class="fa fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="more move-up">
+            <button>More Projects <i class="fa fa-arrow-right"></i></button>
+        </div>
+    </section>
+    <section class="section4" id="section4">
+        <h1>Do you have a Project Idea? <br>Let's discuss your project!</h1>
+        <p>I'm always open to discussing new projects  and creative ideas. Let's <br>
+            connect and build something amazing together
+        </p>
+        <button class="move-up">Let's work Together <i class="fa fa-arrow-right" style="margin-left: 10px;"></i></button>        
+    </section>
+    <section class="section5" id="section5">
+        <h2 class="move-up">My Innovative Skills Are::</h2>
+        <div class="but-skills move-up">
+            <button class="skill-btn active" data-tab="1">HTML</button>
+            <button class="skill-btn" data-tab="2">CSS</button>
+            <button class="skill-btn" data-tab="3">JAVASCRIPT</button>
+            <button class="skill-btn" data-tab="4">PYTHON</button>
+            <button class="skill-btn" data-tab="5">DJANGO</button>
+        </div>
+        <div class="skill-contents active" id="tab-1">
+            <i class="fa fa-code"></i>
+            <div class="length">
+                <div class="bar1">
+                    <div class="bar2"></div>
+                </div>
+            </div>
+        </div>
+        <div class="skill-contents" id="tab-2">
+            <i class="fa-brands fa-css3-alt"></i>
+            <div class="length">
+                <div class="bar1">
+                    <div class="bar2" id="cssbar2"></div>
+                </div>
+            </div>
+        </div>
+        <div class="skill-contents" id="tab-3">
+            <i class="fa-brands fa-js-square"></i>
+            <div class="length">
+                <div class="bar1">
+                    <div class="bar2" id="jsbar2"></div>
+                </div>
+            </div>
+        </div>
+        <div class="skill-contents" id="tab-4">
+            <i class="fab fa-python"></i>
+            <div class="length">
+                <div class="bar1">
+                    <div class="bar2" id="pythonbar2"></div>
+                </div>
+            </div>
+        </div>
+        <div class="skill-contents" id="tab-5">
+            <i class="fa-solid fa-server"></i>
+            <div class="length">
+                <div class="bar1">
+                    <div class="bar2" id="djangobar2"></div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="section6" id="section6">
+        <div class="section6-container">
+            <div class="section6-contact-info move-up">
+                <div class="address">
+                    <h2>Contact Information</h2>
+                    <div class="address-shots">
+                        <div class="address-shots-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="address-shots-content move-up">
+                            198 West 21th Street, Suite 721 Nigeria NG 1001611 Nigeria NG 1001611
+                        </div>
+                        
+                    </div>
+                    <div class="address-shots" id="shots-center">
+                        <div class="address-shots-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="address-shots-content move-up">
+                            <a href="phoneto:+2349131580378">+2349131580378</a>
+                        </div>
+                    </div>
+                    <div class="address-shots" id="shots-center">
+                        <div class="address-shots-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="address-shots-content move-up">
+                            <a href="mailto:oyinbook@gmail.com">oyinbook@gmail.com</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="effects"></div>
+            </div>
+            <div class="section6-form move-up">
+                <h2>Message Me:</h2>
+                <form method="post">
+                    {% csrf_token %}
+                    {{form.as_p}}
+                    {% comment %} <input type="email" placeholder="Email: " required>
+                    <input type="text" placeholder="Subject: " required> {% endcomment %}
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>Copyright &copy; 2025. All right reserved Developed by <a href="mailto:oyinbook@gmail.com">oyinbook@gmail.com</a></p>
+    </footer>
+    <script src="{% static 'script.js'%}"></script>
+</body>
+</html>
