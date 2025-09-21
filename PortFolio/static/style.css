@@ -15,6 +15,7 @@ nav{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    /* border: 2px solid red; */
     align-items: center;
     padding: 10px;
     transition: background 0.5s ease;
@@ -45,20 +46,20 @@ nav .nav-links{
     align-items: center;
 }
 nav .logo .logo-circle{
-    width: 60px;
-    height: 60px;
+    width: 45px;
+    height: 45px;
     background: #03B5AA;
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     color: #0C1B33;
-    font-size: 2.5rem;
-    font-weight: bolder;
+    font-size: 2.1rem;
+    font-weight: 900;
 }
 .logo h2{
     color: #03B5AA;
-    font-size: 2.3rem;
+    font-size: 1.8rem;
     margin-left: 10px;
 }
 nav .nav-links ul{
@@ -68,16 +69,17 @@ nav .nav-links ul{
 nav .nav-links ul a{
     text-decoration: none;
     color: #03B5AA;
-    padding: 30px;
+    padding: 20px;
     /* background: red; */
     /* border: 2px solid blue; */
+    font-size: 14px;
     margin-left: 15px;
     transition: color 0.5s ease;
 }
 nav .nav-links ul a:hover{
     color: #fff;
+    font-weight: 600;
 }
-
 .hamburger-container{
     width: 5%;
     height: 100%;
@@ -99,32 +101,6 @@ section{
     margin-top: 2% !important;
     background-color: #fff;
 }
-.message{
-    width: 98%;
-    height: 8%;
-    display: flex;
-    justify-content: left;
-    align-items: center;
-    background-color: #0C1B23;
-    margin-top: 5%;
-    margin-left: 5px;
-    margin-bottom: 3px;
-    border-radius: 10px;
-    cursor: pointer;
-    opacity: 0;
-    transform: translateX(-30px);
-    transition: opacity 1s ease, transform 1s ease;
-}
-.message.active{
-    opacity: 1;
-    transform: translateX(0);
-}
-.message p{
-    margin-left: 20px;
-    font-size: 15px;
-    color: #03B5AA;
-    
-}
 .section1{
     display: flex;
     flex-direction: row;
@@ -132,7 +108,7 @@ section{
     align-items: center;
     /* padding: 20px; */
     /* border: 2px solid red; */
-    margin-top: 4% !important;
+    margin-top: 9% !important;
     border-radius: 10px;
     background: #0C1B33;
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.8);
@@ -148,7 +124,6 @@ section{
 .sec2{
     width: 95%;
     height: 95%;
-    /* border: 2px solid red; */
     border-radius: 10px;
     background: #0C1B33;
     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.8);
@@ -161,7 +136,6 @@ section{
 .sec2 aside{
     width: 30%;
     height: 80%;
-    /* border: 2px solid red; */
      display: flex;
     justify-content: center;
     align-items: center;
@@ -174,11 +148,10 @@ section{
 .social-links{
     width: 15%;
     height: 8%;
-    /* border: 2px solid red; */
     border-radius: 5px;
     background: #03B5AA;
     position: absolute;
-    top: 186%;
+    top: 198%;
     /* margin-bottom: 10px;     */
     display: flex;
     flex-direction: row;
@@ -194,7 +167,7 @@ section{
     transform: translateY(0);
 }
 .social-links i{
-    font-size: 20px;
+    font-size: 15px;
     color: #0C1B33;
 }
 .sec2 aside img{
@@ -215,7 +188,6 @@ section{
 .sec2 main{
     width: 45%;
     height: 80%;
-    /* border: 2px solid red; */
     display: flex;
     justify-content: left;
     align-items: center;
@@ -223,24 +195,22 @@ section{
 .sec2 main .inner{
     width: 90%;
     height: 75%;
-    /* border: 2px solid red; */
-
     padding: 10px;
 }
 .sec2 main .inner h2{
-    font-size: 2.5rem;
+    font-size: 2rem;
     color: #03B5AA;
 }
 .sec2 main .inner p{
     color: #fff;
+    font-size: 12px;
 }
 .sec2 main .inner .inner-button{
-    width: 70%;
+    width: 80%;
     height: 12%;
     opacity: 0;
     transform: translateX(-20px);
     transition: opacity 1s ease, transform 1s ease;
-    /* border: 2px solid red; */
     margin-top: 30px;
 }
 .sec2 main .inner .inner-button.active{
@@ -248,7 +218,7 @@ section{
     transform: translateX(0);
 }
 .sec2 main .inner .inner-button button{
-    padding: 18px 43px;
+    padding: 13px 40px;
     cursor: pointer;
     border-radius: 5px;
     border: none;
@@ -264,6 +234,100 @@ section{
 .sec2 main .inner .inner-button .project{
     background: #03B5AA;
     color: #fff;
+}
+.servicesec{
+    height: 120%;
+    background: #03B5AA;
+}
+.servicesec .service_heading{
+    width: 100%;
+    height: 8%;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+.servicesec .service_heading h2{
+    font-size: 2rem;
+    color: #0C1B33;
+    margin: 10px !important;
+}
+.servicesec .service_content{
+    width: 100%;
+    height: 92%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    /* padding: 10px; */
+}
+.servicesec .service_content .service_content-objects{
+    width: 33%;
+    height: 90% !important;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.servicesec .service_content .service_content-objects .service-info{
+    width: 95%;
+    height: 48%;
+    background: #0C1B33;
+    border-radius: 15px;
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.8);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+.servicesec .service_content .service_content-objects .service-info.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+.servicesec .service_content .service_content-objects .service-info .service-icon{
+    width: 100%;
+    height: 30%;
+    font-size: 30px;
+    /* color: #03B5AA; */
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+.servicesec .service_content .service_content-objects .service-info .service-icon i{
+    padding: 15px;
+    /* border: 2px solid red; */
+    margin-left: 5%;
+    background: #03B5AA;
+    color: #0C1B33;
+    border-radius: 10px;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+.servicesec .service_content .service_content-objects .service-info .service-icon i:hover{
+    background: transparent;
+    border: 1px solid #03B5AA;
+    color: #03B5AA;
+}
+.servicesec .service_content .service_content-objects .service-info .service-text{
+    width: 100%;
+    height: 45%;
+    /* border: 2px solid red; */
+}
+.servicesec .service_content .service_content-objects .service-info .service-text h3{
+    font-size: 20px;
+    padding-left: 25px;
+    color: #03B5AA;
+}
+.servicesec .service_content .service_content-objects .service-info .service-text h3:hover{
+    color: #0ce3d5;
+}
+.servicesec .service_content .service_content-objects .service-info .service-text p{
+    padding: 0px 25px;
+    color: #03b5a991;
+    font-size: 12px;
 }
 .section3{
     display: flex;
@@ -285,13 +349,13 @@ section{
     align-items: center; */
 }
 .section3 .heading h2{
-    font-size: 2.5rem;
+    font-size: 2rem;
     color: #0C1B33;
     text-align: center;
 }
 .section3 .heading p{
     text-align: center;
-    font-size: 1rem;
+    font-size: 0.7rem;
     color: #0C1B33;
     font-family: Arial;
 }
@@ -356,24 +420,29 @@ section{
     width: 100%;
     height: 45%;
     /* border: 2px solid red; */
-    padding: 10px;
+    padding: 5px;
 }
 .section3 .content .content-container .box-project .values p{
-    font-size: 12px;
+    font-size: 10px;
     color: #fff;
     font-weight: bold;
 }
 .section3 .content .content-container .box-project .values h2{
     color: #03B5AA;
+    font-size: 15px;
 }
 .section3 .content .content-container .box-project .values button{
-    padding: 15px 55px;
+    padding: 15px 40px;
     border: none;
     outline: none;
     cursor: pointer;
     background: #03B5AA;
-    color: #fff;
-    border-radius: 0% 10px;
+    color: #0C1B33;
+    border-radius: 0% 5px;
+    /* border: 2px solid red; */
+    margin-top: 15px;
+    font-weight: bolder;
+    font-size: 12px;
 }
 .section3 .content .content-container .box-project .values button i{
     margin-left: 10px;
@@ -395,10 +464,10 @@ section{
     transform: translateX(0);
 }
 .section3 .more button{
-    padding: 20px 50px;
+    padding: 15px 45px;
     background: #0C1B33;
-    color: #fff;
-    font-size: 1rem;
+    color: #0ce3d5;
+    font-size: 0.7rem;
     border: none;
     outline: none;
     border-radius: 5px;
@@ -415,12 +484,12 @@ section{
     align-items: center;
 }
 .section4 h1{
-    font-size: 3.5rem;
+    font-size: 2.5rem;
     color: #03B5AA;
     text-align: center;
 }
 .section4 p{
-    font-size: 1.1rem;
+    font-size: 0.8rem;
     word-spacing: 2px;
     text-align: center;
     color: #fff;
@@ -429,13 +498,13 @@ section{
     
 }
 .section4 button{
-    padding: 17px 50px;
+    padding: 17px 40px;
     border: none;
     outline: none;
     cursor: pointer;
     border-radius: 5px;
     background: #03B5AA;
-    font-size: 1rem;
+    font-size: 0.8rem;
     font-weight: bolder;
     opacity: 0;
     transform: translateX(-30px);
@@ -452,22 +521,45 @@ section{
     justify-content: space-evenly;
     align-items: center;
     background: #0C1B33;
+    /* border: 2px solid red; */
 }
 .section5 h2{
-    font-size: 2rem;
+    font-size: 1.5rem;
     color: #03B5AA;
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 1s ease, transform 1s ease;
 }
+.section5 .but-skills-container{
+    width: 70%;
+    /* border: 2px solid red; */
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
 .section5 h2.active{
     opacity: 1;
     transform: translateY(0);
 }
-.section5 .but-skills{
-    width: 70%;
-    height: 20%;
-    /* border: 2px solid red; */
+.section5  .but-skills-container .skills-content-container{
+    width: 100%;
+    height: 40%;
+    /* border: 2px solid blue; */
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 1s ease, transform 1s ease;
+    margin: 0 !important;
+}
+.section5 .skills-content-container.active{
+    opacity: 1;
+    transform: translateX(0);
+}
+.section5  .but-skills-container .but-skills{
+    width: 100%;
+    height: 40%;
+    /* border: 2px solid yellow; */
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
@@ -481,12 +573,12 @@ section{
     transform: translateY(0);
 }
 .section5 .but-skills .skill-btn{
-    padding: 18px 65px;
+    padding: 15px 50px;
     background: #03B5AA;
     border-radius: 5px;
     color: #0C1B33;
     font-weight: bolder;
-    font-size: 1rem;
+    font-size: 0.8rem;
     border: none;
     outline: none;
     cursor: pointer;
@@ -498,8 +590,8 @@ section{
     border: 1px solid #043431;
 }
 .section5 .skill-contents{
-    width: 65%;
-    height: 30%;
+    width: 100%;
+    height: 100%;
     /* border: 2px solid red; */
     border-radius: 5px;
     background: #0C1B23;
@@ -512,7 +604,7 @@ section{
     align-items: center;
 }
 .section5 .skill-contents i{
-    font-size: 40px;
+    font-size: 25px;
     color: #03B5AA;
     padding: 10px 20px;
     /* border: 2px solid red; */
@@ -563,8 +655,9 @@ section{
     display: flex;
     justify-content: center;
     align-items: center;
+    /* border: 2px solid red; */
     background: #03B5AA;
-   height: 85%;
+    height: 85%;
 }
 .section6-container{
     width: 95%;
@@ -580,99 +673,58 @@ section{
 }
 .section6-container .section6-contact-info{
     width: 35%;
-    height: 85%;
-    /* border: 2px solid red; */
-    border-radius: 5px;
-    /* background: #03B5AA; */
-    background: #0C1B23;
+    height: 88%;
+    /* border: 2px solid blue; */
+    border-radius: 5px;   
+    padding: 15px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
     flex-direction: column;
     opacity: 0;
     transform: translateX(-50px);
     transition: opacity 1s ease, transform 1s ease;
 }
+
 .section6-container .section6-contact-info.active{
     opacity: 1;
     transform: translateX(0);
 }
 .section6-container .section6-contact-info .address{
     width: 100%;
-    height: 70%;
-    /* border: 2px solid blue; */
-
-}
-.section6-container .section6-contact-info .address .address-shots .address-shots-content{
-    width: 85%;
-    height: 100%;
+    height: 45%;
     /* border: 2px solid red; */
-    display: flex;
-    justify-content: left;
-    align-items: center;
-    opacity: 0;
-    transform: translateX(20px);
-    transition: opacity 1s ease, transform 1s ease;
+    border-radius: 5px;
+    background: #0C1B23;
 }
-.section6-container .section6-contact-info .address .address-shots .address-shots-content.active{
-    opacity: 1;
-    transform: translateX(0);
-}
-.section6-container .section6-contact-info .effects{
-    width: 100%;
-    height: 30%;
-    /* border: 2px solid red; */
-}
-.address h2{
-    font-size: 2rem;
+.section6-container .section6-contact-info .address h3, .section6-container .section6-contact-info .contacts-info h3{
     color: #03B5AA;
-    padding: 20px;
+    padding-left: 20px;
 }
-.address-shots{
-    width: 80%;
-    height: 17%;
-    /* border: 2px solid yellow; */
-    padding: 10px;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-items: center;
-    color: #03B5AA;
+.section6-container .section6-contact-info .address p, .section6-container .section6-contact-info .contacts-info p{
+    color: #0ce3d5;
+    padding-left: 20px;
+    font-size: 13px;
+    margin-bottom: 25px;
 }
-#shots-center{
-    justify-content: left !important;
-}
-#shots-center a{
-    margin-left: 20px;
+.section6-container .section6-contact-info .contacts-info p a{
     text-decoration: none;
-    font-size: 18px;
+    color: #0ce3d5;
 }
-#shots-center a:hover{
+.section6-container .section6-contact-info .contacts-info p a:hover{
     color: #fff;
+    text-decoration: underline;
 }
-.address-shots-icon{
-    width: 15%;
-    height: 100%;
-    /* border: 2px solid yellow; */
-    display: flex;
-    justify-content: left;
-    align-items: center;
-}
-.address-shots i{
-    font-size: 20px;
-    color:#0C1B33;
-    border-radius: 50%;
-    width: 50px;
-    height: 50px;
-    background: #03B5AA;
+
+.section6-container .section6-contact-info .contacts-info{
+    width: 100%;
+    height: 45%;
     /* border: 2px solid red; */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    cursor: pointer;
+    background: #0C1B23;
+    border-radius: 5px;
 }
 .section6-container .section6-form{
-    width: 30%;
+    width: 45%;
     height: 78%;
     /* border: 2px solid red; */
     background: #0C1B23;
@@ -687,12 +739,12 @@ section{
     transform: translateX(0);
 }
 .section6-container .section6-form h2{
-    font-size: 2.2rem;
+    font-size: 1.8rem;
     color: #03B5AA;
 }
 .section6-container .section6-form form{
     width: 100%;
-    height: 50%;
+    height: 70%;
     /* border: 2px solid red; */
     display: flex;
     flex-direction: column;
@@ -703,21 +755,25 @@ section{
 }
 .section6-container .section6-form form label{
     color: #03B5AA;
+    font-size: 12px;
 }
 .section6-container .section6-form form input{
+    width: 100%;
+    height: 50px;
     border: none;
-    height: 45px !important;
+    outline: #03B5AA;
     border-radius: 5px;
     font-size: 15px;
-    width: 100%;
-    /* border: 2px solid yellow; */
+    background: transparent;
+    border: 1px solid #03B5AA;
+    color: #fff;
     
 }
 .section6-container .section6-form form input:hover{
     box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.4);
 }
 .section6-container .section6-form form input::placeholder{
-    /* margin-left: 5%; */
+    margin-left: 5%;
     color: #03B5AA;
 }
 .section6-container .section6-form form button{
@@ -749,20 +805,20 @@ section{
 .section1 main .main-1{
     width: 100%;
     height: 60%;
-    /* border: 2px solid red; */
+    /* border: 2px solid blue; */
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: left;
 }
 .section1 main .main-1 .main-1-heading{
-    width: 80%;
+    width: 90%;
     height: 40%;
     /* border: 2px solid red; */
-    margin-top: 100px;
+    margin-top: 50px;
 }
 .section1 main .main-1 .main-1-heading h2{
-    font-size: 3rem;
+    font-size: 2.5rem;
     margin-left: 20px;
     color: #03B5AA;
     
@@ -791,10 +847,9 @@ section{
     transform: translateY(0);
 }
 .section1 main .main-1 .main-1-text p{
-    font-size: 17px;
+    font-size: 12px;
     margin-left: 20px;
-    word-spacing: 5px;
-    white-space: wrap;
+    /* word-spacing: 5px; */
     color: #fff;
     text-align: left;
     
@@ -802,12 +857,12 @@ section{
 
 .section1 main .main-1 .main-1-button{
     width: 80%;
-    height: 20%;
+    height: 30%;
     /* border: 2px solid red; */
     
 }
 .section1 main .main-1 .main-1-button button{
-    padding: 15px 50px;
+    padding: 14px 45px;
     margin-left: 20px;
     border: none;
     outline: none;
@@ -823,6 +878,7 @@ section{
 .section1 main .main-1 .main-1-button button a{
     text-decoration: none;
     color: #0C1B33;
+
 }
 .section1 main .main-1 .main-1-button button:hover{
     transform: translateY(-10px);
@@ -866,6 +922,7 @@ section{
 }
 .heads h2{
     color: #03B5AA;
+    font-size: 18px;
 }
 .text{
     width: 100%;
@@ -913,10 +970,11 @@ footer{
 footer p{
     color: #03B5AA;
     text-align: center;
+    font-size: 12px;
 }
 footer a{
     text-decoration: none;
-
+    transition: color 0.3s ease, text-decoration 0.3s ease;
 }
 footer a:hover{
     text-decoration: underline;
@@ -988,15 +1046,15 @@ footer a:hover{
     .section1{
         /* border: 2px solid red; */
         flex-direction: column;
-        height: 150%;
+        height: 180%;
     }
     .section1 main{
         /* border: 2px solid red; */
         width: 100%;
-        height: 65%;
+        height: 60%;
     }
     .section1 main .main-1{
-        height: 40%;
+        height: 50%;
         /* border: 2px solid green; */
     }
     .section1 main .main-1 .main-1-heading{
@@ -1004,20 +1062,25 @@ footer a:hover{
         height: 30%;
     }
     .section1 main .main-1 .main-1-heading h2{
-        font-size: 30px;
+        font-size: 25px;
         /* border: 2px solid red; */
         margin-top: 10px;
+    }
+    .section1 main .main-1 .main-1-button{
+        /* border: 2px solid red; */
+        width: 100%;
+
     }
     .section1 main .main-1 .main-1-button button{
         margin-top: 0;
     }
     .section1 main .main-1 .main-1-text p{
-        display: none;
-        /* font-size: 15px; */
+        /* display: none; */
+        font-size: 10px;
     }
     .section1 main .main-2{
-        /* border: 2px solid red; */
-        height: 60%;
+        /* border: 2px solid blue; */
+        height: 50%;
         flex-direction: column;
     }
     .section1 main .main-2 .same{
@@ -1027,8 +1090,8 @@ footer a:hover{
     }
     .section1 aside{
         /* border: 2px solid blue; */
-        height: 35%;
-        width: 90%;
+        height: 40%;
+        width: 80%;
         justify-content: center;
         align-items: center;
         margin-right: 0;
@@ -1038,87 +1101,222 @@ footer a:hover{
         width: 100%;
     }
     .section2{
-        height: 150%;
+        /* border: 2px solid red; */
+        height: 170%;
     }
     .sec2{
+        /* border: 2px solid red; */
         flex-direction: column;
     }
     .sec2 aside{
         width: 90%;
+        /* border: 2px solid blue; */
     }
     .sec2 main{
         width: 90%;
+        /* border: 2px solid yellow; */
+    }
+    .sec2 main .inner{
+        /* border: 2px solid red; */
+        height: 90%;
+        width: 100%;
+    }
+    .sec2 main .inner h2{
+        font-size: 25px;
+    }
+    .sec2 main .inner .inner-button{
+        /* border: 2px solid red; */
+        width: 100%;
+    }
+    .sec2 main .inner .inner-button button, .sec2 main .inner .inner-button button a{
+        font-size: 12px;
     }
     .social-links{
-        top: 222%;
+        /* border: 2px solid red; */
+        top: 265%;
         width: 35%;
     }
+    .servicesec{
+        height: 300%;
+        /* border: 2px solid red; */
+    }
+    .servicesec .service_heading{
+        /* border: 2px solid red; */
+        height: 3%;
+    }
+    .servicesec .service_content{
+        /* border: 2px solid red; */
+        flex-direction: column;
+        height: 97%;
+    }
+    .servicesec .service_content .service_content-objects{
+        /* border: 2px solid red; */
+        width: 90%;
+    }
+
+    .servicesec .service_content .service_content-objects .service-info{
+        /* border: 2px solid red; */
+    }
+    .servicesec .service_content .service_content-objects .service-info .service-icon i{
+        margin-left: 3%;
+    }
     .section3{
-        height: 400%;
+        /* border: 2px solid red; */
+        height: 500%;
     }
     .section3 .heading{
         height: 5% !important;
+        /* border: 2px solid red; */
     }
     .section3 .content{
         height: 93%;
+        /* border: 2px solid red; */
     }
     .section3 .more{
+        /* border: 2px solid yellow; */
         height: 2%;
     }
     .section3 .content-container{
+        /* border: 2px solid red; */
         flex-direction: column !important;
     }
     .section3 .content-container .box-project{
-        width: 70% !important;
+        /* border: 2px solid red; */
+        width: 90% !important;
         height: 30% !important;
     }
+    .section3 .content-container .box-project button{
+        margin-top: 0 !important;
+    }
+    .section3 .content-container .box-project .values-p2{
+        padding-right: 20px;
+        margin-bottom: 30px;
+    }
+    .section3 .content-container .box-project button{
+        padding: 15px 65px;
+        /* border: 2px solid red; */
+    }
+    
     .section4{
-        height: 40%;
+        height: 50%;
+        /* border: 2px solid red; */
     }
     .section4 h1{
-        font-size: 2rem;
+        font-size: 1.7rem;
     }
     .section4 p{
-        font-size: 12px;
+        font-size: 10px;
     }
     .section4 button{
-        padding: 20px 40px;
+        padding: 15px 35px;
+        font-size: 12px;
     }
     .section5{
         /* border: 2px solid red; */
+        height: 80%;
     }
-    .section5 .but-skills{
-        /* border: 2px solid red; */
+    .section5 .but-skills-container{
+        /* border: 2px solid yellow; */
+        height: 80%;
         width: 90%;
+        display: flex;
+        flex-direction: row;
+        /* flex-direction: row; */
+    }
+    .section5 .but-skills-container .but-skills{
+        /* border: 2px solid brown; */
+        width: 50%;
+        height: 100%;
+        flex-direction: column;
+    }
+    .section5 .but-skills-container .but-skills .skill-btn{
+        /* border: 2px solid red; */
+        width: 75%;
+        height: 12%;
+        font-size: 10px;
+    }
+    .section5 .but-skills-container .skills-content-container{
+        /* border: 2px solid grey; */
+         width: 50%;
+        height: 100%;
+        background: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents{
+        width: 35%;
+        height: 90%;
+        /* border: 2px solid red; */
+        flex-direction: column;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents i{
+        padding: 10px 10px;
+
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length{
+        /* border: 2px solid red; */
+        height: 80%;
+        width: 50%;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length .bar1{
+        width: 35%;
+        height: 100%;
+        border-radius: none;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length .bar2{
+        width: 100%;
+        height: 90%;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length #cssbar2{
+        width: 100%;
+        height: 85%;
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length #jsbar2{
+        width: 100%;
+        height: 65%;   
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length #pythonbar2{
+        width: 100%;
+        height: 80%;   
+    }
+    .section5 .but-skills-container .skills-content-container .skill-contents .length #djangobar2{
+        width: 100%;
+        height: 90%;   
     }
     .section5 .but-skills .skill-btn{
         padding: 10px 30px;
         font-size: 0.8rem;
     }
-    .section5 .skill-contents{
+    .section6{
         /* border: 2px solid red; */
-        width: 90%;
-        height: 20%;
-    }
-    .section5 .skill-contents i{
-        padding: 5px 15px;
+        height: 150%;
     }
     .section6 .section6-container{
+        /* border: 2px solid yellow; */
         flex-direction: column;
     }
-    .section6 .section6-container .section6-contact-info {
-        height: 45%;
-        width: 90%;
-    }
-    .section6 .section6-container .section6-form {
+    .section6 .section6-container .section6-contact-info{
         width: 80%;
+        height: 55%;
+        /* border: 2px solid red; */
+    }
+    .section6 .section6-container .section6-contact-info .address{
+        height: 50%;
+    }
+    .section6 .section6-container .section6-form{
+        width: 68%;
         height: 45%;
         /* border: 2px solid red; */
-        /* padding: 0 !important; */
     }
-    .section6 .section6-container .section6-form  form{
+    .section6 .section6-container .section6-form h2{
+        font-size: 1.2rem;
+    }
+    .section6 .section6-container .section6-form form{
         /* border: 2px solid red; */
-        height: 65%;
+    }
+    .section6 .section6-container .section6-form form input{
+        height: 45px;
     }
     footer p{
         font-size: 12px;
@@ -1262,6 +1460,33 @@ footer a:hover{
     .sec2 main .inner .inner-button{
         /* border: 2px solid red; */
         width: 90%;
+    }
+    .servicesec{
+        /* border: 2px solid red; */
+        height: 200%;
+    }
+    .servicesec .service_heading{
+        /* border: 2px solid red; */
+        height: 4%;
+    }
+    .servicesec .service_content{
+        /* border: 2px solid red; */
+        flex-direction: column;
+        height: 96%;
+    }
+    .servicesec .service_content .service_content-objects{
+        /* border: 2px solid red; */
+        width: 90%;
+    }
+    .servicesec .service_content .service_content-objects .service-icon{
+        /* border: 2px solid red; */
+        margin-left: -5%;
+    }
+    .servicesec .service_content .service_content-objects .service-info{
+        /* border: 2px solid red; */
+    }
+    .servicesec .service_content .service_content-objects .service-info h3{
+        padding-left: 50px;
     }
     .section3{
         height: 90%;
